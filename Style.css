@@ -1,0 +1,18 @@
+body {
+    background-image: url("back.jpg");
+    background-color: #cccccc;
+    text-align: center;
+   }
+   button{
+    font-size: 60px;
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+    margin-left: 20px;
+    margin-right: 20px;
+
+   }
+   h1{
+    color: aliceblue;
+    font-size: 40px;
+   }

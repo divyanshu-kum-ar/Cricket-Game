@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+  <title>Game</title>
+  <link rel="stylesheet" href="Style.css">
+  <link rel="favicon" href="image.png" type="image/x-icon" >
+</head>
+<body>
+  <h1>🏏 CRICKET GAME 🏏</h1>
+  <button onclick=" divyanshu();
+  
+  if(computerChoice === 'Bat'){
+    result='Match is Tie';
+  }
+   else if(computerChoice === 'Ball'){
+    result='Match is won by the user';
+  }
+  else { result='Match is lost by the user';
+  }
+  document.querySelector('#display').innerText=` Computer Choice is ${computerChoice}. ${result}`;
+  ">BAT</button>
+
+
+<button onclick="
+  divyanshu();
+  if(computerChoice === 'Bat'){
+  result='Match is lost by the user';
+ }
+ else if(computerChoice === 'Ball'){
+  result='Match is Tie';
+}
+else { result='Match is won by the user';
+}
+document.querySelector('#display').innerText=` Computer Choice is ${computerChoice}. ${result}`;
+">BALL</button>
+
+<button onclick="
+ divyanshu();
+ if(computerChoice=== 'Bat'){
+   result='Match is lost by the user'
+ }
+ else if(computerChoice=== 'Ball'){
+   result='Match is won by the user'
+ }
+ else{
+  result='Match is tie'
+ }
+ 
+ document.querySelector('#display').innerText=` Computer Choice is ${computerChoice}. ${result}`;
+">STUMP</button>
+
+<h1 id="display"></h1>
+
+  <script>
+    let result;
+  let computerChoice;
+  function divyanshu(){
+    let randomNumbers = Math.random()*3;
+    if(randomNumbers > 0 && randomNumbers<=1){
+    computerChoice ='Bat';
+    }
+    else if( randomNumbers<=2){
+    computerChoice ='Ball';
+    }
+    else{
+    computerChoice ='Stump';
+    }
+  }
+
+  document.querySelector("#display").innerText=`Computer Choice is ${computerChoice}. ${result}`;
+  </script>
+</body>
+</html>
